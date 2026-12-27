@@ -222,7 +222,7 @@ export const faqs = [
   {
     question: "Can I release and monetize my song on Spotify, Apple Music, and other platforms?",
     answer:
-      "Absolutely. Once you purchase your production, you own the final master recording and can release, distribute, and monetize your song without owing us royalties or additional fees. All we ask is that you credit the producer and, where applicable, the mixing and mastering engineers in your release credits.",
+      "Absolutely. Once you purchase your production, you own the final master recording and can release, distribute, and monetize your song without owing us royalties or additional fees. All we ask is that you credit the producer and, where applicable, the mixing and mastering engineers in your release credits.\n\nIf your beat uses royalty-free sounds, social media monetization has one limit: see the question about samples.",
   },
   {
     question: "Do I own the beat?",
