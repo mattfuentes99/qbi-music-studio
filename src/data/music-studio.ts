@@ -227,12 +227,12 @@ export const faqs = [
   {
     question: "Do I own the beat?",
     answer:
-      "Yes. Once you purchase your custom production, the beat and the resulting master recording are yours. You can release, distribute, and monetize your music without owing us royalties or additional fees. All we ask is that you credit the producer and, where applicable, the mixing and mastering engineers. Simple as that.",
+      "Yes. Once you purchase your custom production, the beat and the resulting master recording are yours. You can release, distribute, and monetize your music without owing us royalties or additional fees. All we ask is that you credit the producer and, where applicable, the mixing and mastering engineers.\n\nThe beat is made for your music, so you can't resell it on its own. And if it uses royalty-free sounds, those can't be exclusive to anyone: see the question about samples.",
   },
   {
     question: "Can I register the song in my name? What if my beat uses samples?",
     answer:
-      "Yes. The song is yours, so you can register it in your name, distribute it and collect your royalties.\n\nThere's one exception, and only if your beat uses royalty-free sounds from libraries like Splice or Cymatics. Other artists can use those same sounds, so you can't extract them, reuse them in other projects or resell them on their own, and you can't add your song to automated claim systems. That means YouTube Content ID, Meta Rights Manager, Audible Magic and similar tools on any platform, including the “social media monetization” add-ons some distributors offer. You can still release your song on streaming platforms and collect your royalties. If your beat uses sounds like these, we'll tell you.",
+      "Yes. The song is yours, so you can register it in your name, distribute it and collect your royalties.\n\nThere's one exception, and only if your beat uses royalty-free sounds from libraries like Splice or Cymatics. Other artists can use those same sounds, so you can't extract them, reuse them in other projects or resell them on their own, and you can't add your song to automated claim systems. That means YouTube Content ID, Meta Rights Manager, Audible Magic and similar tools on any platform, including the “social media monetization” add-ons some distributors offer. You can still release your song on streaming platforms and collect your royalties. When we deliver your beat, we'll tell you in writing whether it uses sounds like these.",
   },
   {
     question: "What if I don't know which package to choose?",

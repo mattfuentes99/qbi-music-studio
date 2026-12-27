@@ -41,10 +41,8 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          Our packages (THE SINGLE, THE COMBO and THE FULL MEAL) are custom work. Once you've paid in full, the beat and the
-          resulting master are yours, except for any third-party sounds described in section 4. You can release, distribute,
-          register and monetize your song worldwide, with no time limit, no stream limit and no royalties or extra fees owed
-          to us.
+          Our packages (THE SINGLE, THE COMBO and THE FULL MEAL) are custom work. Once you've paid in full, the beat and the resulting master are yours. The only exception is any royalty-free sounds in it, which you can use under section 4 but nobody can own exclusively. You can release, distribute,
+          register and monetize your song worldwide, with no time limit, no stream limit and no royalties or extra fees owed to us. Sections 5 and 10 explain the two limits: automated claim systems, when they apply, and reselling the beat on its own.
         </p>
         <p>Until full payment, all rights stay with us and the drafts are only for you to review.</p>
         <p>We won't sell or license your custom beat to anyone else.</p>
@@ -67,8 +65,7 @@ const sections: LegalSection[] = [
           <li>Another artist may have used the same sound in a different song. This does not constitute an infringement by us or by them.</li>
         </ul>
         <p>
-          When an instrumental contains sounds of this type, we will disclose it in your Agreement, in writing or, if there is
-          one, on the product listing.
+          When we deliver your beat, we will tell you in writing whether it contains sounds of this type. If we already know before then, we will also say so in your Agreement or, if there is one, on the product listing. We don't publish which sounds we used, but we keep their licenses and will provide them if they are needed to resolve a claim.
         </p>
       </>
     ),
@@ -90,7 +87,7 @@ const sections: LegalSection[] = [
         <ul>
           <li><strong>If the instrumental (your beat) contains royalty-free sounds or any other non-exclusive third-party sounds,</strong> you may not register the instrumental or your song in these systems, either directly or through your distributor (including “social media monetization” or “UGC” packs).</li>
           <li><strong>If you hold a non-exclusive license,</strong> you may not do so under any circumstances.</li>
-          <li><strong>If the instrumental is custom-made and contains no third-party sounds,</strong> this limitation does not apply. Please contact us in writing first.</li>
+          <li><strong>If the instrumental is custom-made and contains no third-party sounds,</strong> this limitation does not apply. Please contact us in writing first, so we can confirm it.</li>
         </ul>
         <p>
           This does not prevent you from registering your song under your own name, distributing it to streaming platforms, or
@@ -249,7 +246,7 @@ createRoot(document.getElementById("root")!).render(
     updated="December 27, 2026"
     intro={
       <>
-        <p><strong>The short version:</strong> a custom beat you've paid for is yours to release and monetize. Credit the producer, don't resell the beat or its sounds on their own, and keep your song out of automated claim systems, like YouTube Content ID, if the beat uses royalty-free samples.</p>
+        <p><strong>The short version:</strong> a custom beat you've paid for is yours to release and monetize. Credit the producer, don't resell the beat or its sounds on their own, and keep your song out of automated claim systems, like YouTube Content ID, if the beat uses royalty-free sounds. We'll tell you in writing whether it does.</p>
         <p>The full terms are below.</p>
       </>
     }
