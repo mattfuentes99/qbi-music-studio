@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { studioNavLinks, BOOKING_URL } from "@/data/music-studio";
 import { cn } from "@/lib/utils";
 import { useBooking } from "./booking-context";
-import { MAIN_URL } from "@/lib/site";
 import circle from "@/assets/qbi-circle-white.png.asset.json";
 
 /** Floating pill navigation — Music Studio page only. */
@@ -42,11 +41,17 @@ export const StudioNav = () => {
     document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const scrollToTop = (e: React.MouseEvent) => {
+    e.preventDefault();
+    setOpen(false);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <header className="fixed inset-x-0 top-4 z-50 px-4 sm:top-6">
       <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-3 rounded-full border border-white/15 bg-black/70 px-4 backdrop-blur-md sm:px-5">
-        <a href={`${MAIN_URL}/`} aria-label="QBI! Records — main website" className="flex shrink-0 items-center">
-          <img src={circle.url} alt="QBI! Records" className="h-8 w-8" />
+        <a href="#top" onClick={scrollToTop} aria-label="QBI! Music Studio — back to top" className="flex shrink-0 items-center">
+          <img src={circle.url} alt="" className="h-8 w-8" />
         </a>
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Music Studio">
