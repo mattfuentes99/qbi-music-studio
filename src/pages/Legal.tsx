@@ -57,16 +57,19 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          Some beats, including exclusive and custom ones, may contain sounds or loops from royalty-free libraries such as
-          Splice, Cymatics or similar services. Those libraries license their sounds to many people, so nobody gets exclusive rights over an
-          individual sound.
+          Some beats, including exclusive and custom-made ones, may contain sounds, loops or presets from royalty-free
+          libraries such as Splice, Cymatics or similar platforms. These libraries license their sounds to multiple users, so
+          no one obtains exclusive rights to any individual sound.
         </p>
         <ul>
-          <li>You can use those sounds as part of your finished beat and song, including commercially.</li>
-          <li>You can't sell, share or license them separately, or claim them as only yours.</li>
-          <li>Another artist may have used the same sound in a different song. That isn't a breach by us or by them.</li>
+          <li>You may use these sounds as part of your finished instrumental and song, including for commercial purposes.</li>
+          <li>You may not extract them (including from the stems), reuse them in other projects, sell, share or license them separately, or claim exclusive ownership over them.</li>
+          <li>Another artist may have used the same sound in a different song. This does not constitute an infringement by us or by them.</li>
         </ul>
-        <p>If your beat contains sounds like these, we'll tell you.</p>
+        <p>
+          When an instrumental contains sounds of this type, we will disclose it in your Agreement, in writing or, if there is
+          one, on the product listing.
+        </p>
       </>
     ),
   },
