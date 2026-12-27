@@ -114,7 +114,7 @@ export const StudioClosing = () => {
           </div>
 
           <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-4 lg:mt-16 lg:pt-6">
-            <p className="text-[9px] text-[#a1a1aa] sm:text-xs">© {new Date().getFullYear()} QBI! Records. All rights reserved.</p>
+            <p className="text-[9px] text-[#a1a1aa] sm:text-xs">© {Math.max(2027, new Date().getFullYear())} QBI! Records. All rights reserved.</p>
             <div className="flex shrink-0 gap-4 sm:gap-6">
               <a href="/privacy/" className="py-1 text-[10px] text-[#a1a1aa] hover:text-white sm:text-xs">Privacy</a>
               <a href="/legal/" className="py-1 text-[10px] text-[#a1a1aa] hover:text-white sm:text-xs">Legal</a>

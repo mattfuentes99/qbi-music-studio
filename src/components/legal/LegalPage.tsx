@@ -69,7 +69,7 @@ export const LegalPage = ({ title, updated, intro, sections, current }: Props) =
 
     <footer className="border-t border-white/10 px-5 py-6 sm:px-8">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 text-xs text-[#a1a1aa]">
-        <p>© {new Date().getFullYear()} QBI! Records. All rights reserved.</p>
+        <p>© {Math.max(2027, new Date().getFullYear())} QBI! Records. All rights reserved.</p>
         <div className="flex gap-6">
           <a href="/privacy/" aria-current={current === "privacy" ? "page" : undefined} className="hover:text-white">Privacy</a>
           <a href="/legal/" aria-current={current === "legal" ? "page" : undefined} className="hover:text-white">Legal</a>
