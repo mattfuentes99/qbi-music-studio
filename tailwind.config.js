@@ -2,7 +2,7 @@
 const token = (name) => `hsl(var(--${name}))`;
 
 export default {
-  content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  content: ["./index.html", "./privacy/index.html", "./legal/index.html", "./src/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {

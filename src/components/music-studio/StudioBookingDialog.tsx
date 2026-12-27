@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
+import { CONTACT_EMAIL } from "@/data/qbi";
 import { cn } from "@/lib/utils";
 import { emptyInquiry, type InquiryValues } from "@/lib/studio-inquiry";
 import { BookingContext, type BookingOptions, type BookingTab } from "./booking-context";
@@ -136,10 +137,17 @@ export const StudioBookingProvider = ({ children }: { children: ReactNode }) => 
                 <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
                   <section {...panelProps("message")} className="p-5 sm:p-8">
                     {isDesktop && (
-                      <h3 id="booking-heading-message" className="display mb-6 text-xl text-white">
+                      <h3 id="booking-heading-message" className="display mb-3 text-xl text-white">
                         Send a message
                       </h3>
                     )}
+                    <p className="mb-6 text-sm leading-relaxed text-[#a1a1aa]">
+                      Email us at{" "}
+                      <a href={`mailto:${CONTACT_EMAIL}`} className="text-white underline underline-offset-4 hover:text-accent">
+                        {CONTACT_EMAIL}
+                      </a>{" "}
+                      or fill in the form, and someone from our team will get back to you in the next few hours.
+                    </p>
                     <StudioInquiryForm
                       idPrefix="booking"
                       compact

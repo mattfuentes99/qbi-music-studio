@@ -9,6 +9,7 @@ import { StudioTeam } from "@/components/music-studio/StudioTeam";
 import { StudioBeats } from "@/components/music-studio/StudioBeats";
 import { StudioFAQ } from "@/components/music-studio/StudioFAQ";
 import { StudioClosing } from "@/components/music-studio/StudioClosing";
+import { BackToTop } from "@/components/music-studio/BackToTop";
 import { StudioBookingProvider } from "@/components/music-studio/StudioBookingDialog";
 
 const MusicStudio = () => {
@@ -29,6 +30,7 @@ const MusicStudio = () => {
         <StudioFAQ />
         <StudioClosing />
       </main>
+      <BackToTop />
     </div>
     </StudioBookingProvider>
   );

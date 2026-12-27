@@ -50,7 +50,7 @@ export const StudioNav = () => {
   return (
     <header className="fixed inset-x-0 top-4 z-50 px-4 sm:top-6">
       <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-3 rounded-full border border-white/15 bg-black/70 px-4 backdrop-blur-md sm:px-5">
-        <a href="#top" onClick={scrollToTop} aria-label="QBI! Music Studio — back to top" className="flex shrink-0 items-center">
+        <a href="#top" onClick={scrollToTop} aria-label="QBI! Music Studio — back to top" className="hidden shrink-0 items-center md:flex">
           <img src={circle.url} alt="" className="h-8 w-8" />
         </a>
 
@@ -70,7 +70,8 @@ export const StudioNav = () => {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        {/* On mobile the bar holds only these two: the button on the left, the menu on the right. */}
+        <div className="contents md:flex md:items-center md:gap-2">
           <a
             href={BOOKING_URL}
             onClick={(e) => {

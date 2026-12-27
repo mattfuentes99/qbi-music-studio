@@ -20,13 +20,13 @@ export const StudioSchools = () => (
     <h2 id="studio-schools-heading" className="px-5 text-center text-lg font-bold text-white sm:text-xl">
       Our team comes from
     </h2>
-    <div className="mx-auto mt-10 flex max-w-[1280px] flex-wrap items-center justify-center gap-x-10 gap-y-8 xl:flex-nowrap xl:gap-x-14">
+    <div className="mx-auto mt-8 grid max-w-md grid-cols-3 items-center justify-items-center gap-x-5 gap-y-7 md:mt-10 md:flex md:max-w-[1280px] md:flex-wrap md:justify-center md:gap-x-10 md:gap-y-8 xl:flex-nowrap xl:gap-x-14">
       {schools.map((school) => (
         <img
           key={school.name}
           src={school.src}
           alt={school.name}
-          className={`w-auto max-w-none shrink-0 opacity-70 transition-opacity duration-300 hover:opacity-100 ${school.className}`}
+          className={`w-auto max-w-full shrink-0 object-contain opacity-70 md:max-w-none transition-opacity duration-300 hover:opacity-100 ${school.className}`}
         />
       ))}
       <span className="shrink-0 whitespace-nowrap text-xs font-medium text-white/70 sm:text-sm">and others</span>

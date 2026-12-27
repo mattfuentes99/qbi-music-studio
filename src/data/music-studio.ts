@@ -230,6 +230,11 @@ export const faqs = [
       "Yes. Once you purchase your custom production, the beat and the resulting master recording are yours. You can release, distribute, and monetize your music without owing us royalties or additional fees. All we ask is that you credit the producer and, where applicable, the mixing and mastering engineers. Simple as that.",
   },
   {
+    question: "Can I register the song in my name? What if my beat uses samples?",
+    answer:
+      "Yes. The song is yours, so you can register it in your name, distribute it and collect your royalties.\n\nThere's one exception, and only if your beat uses royalty-free sounds from libraries like Splice. Other artists can use those same sounds, so you can't resell them on their own or add your song to automatic claim systems like YouTube Content ID or Meta Rights Manager. You can still release and monetize your song as usual. If your beat uses sounds like these, we'll tell you.",
+  },
+  {
     question: "What if I don't know which package to choose?",
     answer:
       "Start with a conversation. Tell us what you want to make, and we'll help you decide whether you need production only, production and mixing, or the full production, mixing, and mastering process.",

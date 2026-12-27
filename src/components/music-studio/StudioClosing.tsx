@@ -68,20 +68,20 @@ export const StudioClosing = () => {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 px-5 py-14 sm:px-8 sm:py-16">
+      <footer className="border-t border-white/10 px-5 pb-20 pt-9 sm:px-8 md:pb-9 lg:py-16">
         <div className="mx-auto max-w-[1600px]">
-          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="grid grid-cols-[1.45fr_0.95fr_1fr_1.3fr] gap-x-3 sm:gap-x-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <a href={`${MAIN_URL}/`} aria-label="QBI! Records — main website">
-                <img src={wordmarkWhite.url} alt="QBI! Records" className="w-40 sm:w-48" />
+                <img src={wordmarkWhite.url} alt="QBI! Records" className="w-20 sm:w-32 lg:w-48" />
               </a>
-              <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#a1a1aa]">QBI! Music Studio</p>
-              <p className="mt-2 text-sm text-[#a1a1aa]/70">Custom production. Your sound. Your record.</p>
+              <p className="mt-3 text-[8px] uppercase tracking-[0.12em] text-[#a1a1aa] sm:text-[10px] lg:mt-5 lg:text-xs lg:tracking-[0.2em]">QBI! Music Studio</p>
+              <p className="mt-1.5 text-[9px] leading-snug text-[#a1a1aa]/80 sm:text-xs lg:mt-2 lg:text-sm lg:text-[#a1a1aa]/70">Custom production. Your sound. Your record.</p>
             </div>
 
             <nav className="lg:col-span-3" aria-label="Footer">
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/60">Navigate</p>
-              <ul className="mt-5 grid gap-2">
+              <p className="text-[8px] font-medium uppercase tracking-[0.1em] text-white/60 sm:text-[10px] lg:text-[11px] lg:tracking-[0.28em]">Navigate</p>
+              <ul className="mt-2.5 grid gap-1.5 leading-4 lg:mt-5 lg:gap-2 lg:leading-normal">
                 {studioNavLinks.map((l) => (
                   <li key={l.href}>
                     <a
@@ -90,7 +90,7 @@ export const StudioClosing = () => {
                         e.preventDefault();
                         document.querySelector(l.href)?.scrollIntoView({ behavior: "smooth" });
                       }}
-                      className="text-sm text-[#a1a1aa] transition-colors hover:text-white"
+                      className="text-[10px] text-[#a1a1aa] sm:text-xs lg:text-sm transition-colors hover:text-white"
                     >
                       {l.label}
                     </a>
@@ -100,24 +100,24 @@ export const StudioClosing = () => {
             </nav>
 
             <div className="lg:col-span-2">
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/60">QBI! Records</p>
-              <ul className="mt-5 grid gap-2">
-                <li><a href="https://qbirecords.com/" className="text-sm text-[#a1a1aa] transition-colors hover:text-white">Who We Are</a></li>
-                <li><a href={`${MAIN_URL}/work`} className="text-sm text-[#a1a1aa] transition-colors hover:text-white">Our Work</a></li>
+              <p className="text-[8px] font-medium uppercase tracking-[0.1em] text-white/60 sm:text-[10px] lg:text-[11px] lg:tracking-[0.28em]">QBI! Records</p>
+              <ul className="mt-2.5 grid gap-1.5 leading-4 lg:mt-5 lg:gap-2 lg:leading-normal">
+                <li><a href="https://qbirecords.com/" className="text-[10px] text-[#a1a1aa] sm:text-xs lg:text-sm transition-colors hover:text-white">Who We Are</a></li>
+                <li><a href={`${MAIN_URL}/work`} className="text-[10px] text-[#a1a1aa] sm:text-xs lg:text-sm transition-colors hover:text-white">Our Work</a></li>
               </ul>
             </div>
 
             <div className="lg:col-span-2">
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/60">Contact</p>
-              <a href={`mailto:${CONTACT_EMAIL}`} className="mt-5 block text-sm text-[#a1a1aa] hover:text-white">{CONTACT_EMAIL}</a>
+              <p className="text-[8px] font-medium uppercase tracking-[0.1em] text-white/60 sm:text-[10px] lg:text-[11px] lg:tracking-[0.28em]">Contact</p>
+              <a href={`mailto:${CONTACT_EMAIL}`} className="mt-2.5 block whitespace-nowrap text-[9px] text-[#a1a1aa] sm:text-xs lg:mt-5 lg:text-sm hover:text-white">{CONTACT_EMAIL}</a>
             </div>
           </div>
 
-          <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-xs text-[#a1a1aa]">© {new Date().getFullYear()} QBI! Records. All rights reserved.</p>
-            <div className="flex gap-6">
-              <a href="https://www.qbirecords.com/privacy" className="text-xs text-[#a1a1aa] hover:text-white">Privacy</a>
-              <a href="https://www.qbirecords.com/legal" className="text-xs text-[#a1a1aa] hover:text-white">Legal</a>
+          <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-4 lg:mt-16 lg:pt-6">
+            <p className="text-[9px] text-[#a1a1aa] sm:text-xs">© {new Date().getFullYear()} QBI! Records. All rights reserved.</p>
+            <div className="flex shrink-0 gap-4 sm:gap-6">
+              <a href="/privacy/" className="py-1 text-[10px] text-[#a1a1aa] hover:text-white sm:text-xs">Privacy</a>
+              <a href="/legal/" className="py-1 text-[10px] text-[#a1a1aa] hover:text-white sm:text-xs">Legal</a>
             </div>
           </div>
         </div>
