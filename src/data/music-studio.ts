@@ -232,7 +232,7 @@ export const faqs = [
   {
     question: "Can I register the song in my name? What if my beat uses samples?",
     answer:
-      "Yes. The song is yours, so you can register it in your name, distribute it and collect your royalties.\n\nThere's one exception, and only if your beat uses royalty-free sounds from libraries like Splice. Other artists can use those same sounds, so you can't resell them on their own or add your song to automatic claim systems like YouTube Content ID or Meta Rights Manager. You can still release and monetize your song as usual. If your beat uses sounds like these, we'll tell you.",
+      "Yes. The song is yours, so you can register it in your name, distribute it and collect your royalties.\n\nThere's one exception, and only if your beat uses royalty-free sounds from libraries like Splice or Cymatics. Other artists can use those same sounds, so you can't resell them on their own or add your song to automated claim systems. That means YouTube Content ID, Meta Rights Manager, Audible Magic and similar tools on any platform, including the “social media monetization” add-ons some distributors offer. You can still release your song on streaming platforms and collect your royalties. If your beat uses sounds like these, we'll tell you.",
   },
   {
     question: "What if I don't know which package to choose?",

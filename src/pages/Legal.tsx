@@ -58,7 +58,7 @@ const sections: LegalSection[] = [
       <>
         <p>
           Some beats, including exclusive and custom ones, may contain sounds or loops from royalty-free libraries such as
-          Splice or Cymatics. Those libraries license their sounds to many people, so nobody gets exclusive rights over an
+          Splice, Cymatics or similar services. Those libraries license their sounds to many people, so nobody gets exclusive rights over an
           individual sound.
         </p>
         <ul>
@@ -72,22 +72,28 @@ const sections: LegalSection[] = [
   },
   {
     id: "content-id",
-    title: "Content ID and automatic claims",
+    title: "Content ID and automated claims",
     body: (
       <>
         <p>
-          Systems such as YouTube Content ID and Meta Rights Manager, and similar tools on TikTok or SoundCloud, scan other
-          people's uploads and claim them automatically. They require exclusive rights to everything in the audio.
+          Systems such as YouTube Content ID, Meta Rights Manager (Facebook/Instagram), Audible Magic (Twitch, Dailymotion,
+          and others), and similar audio fingerprinting tools on TikTok or SoundCloud scan user uploads and automatically
+          claim or block them. These systems require exclusive rights to the entire audio recording.
+        </p>
+        <p>
+          In these terms, <strong>“automated claim systems”</strong> means all of them, and any similar tool on any platform,
+          now or in the future.
         </p>
         <ul>
-          <li><strong>If your beat contains royalty-free or other non-exclusive sounds,</strong> you can't register the beat or your song in those systems, directly or through your distributor.</li>
-          <li><strong>If you have a non-exclusive license,</strong> you can't do it in any case.</li>
-          <li><strong>If your beat is custom and has no third-party sounds,</strong> this limit doesn't apply. Ask us to confirm it in writing first.</li>
+          <li><strong>If the instrumental (your beat) contains royalty-free sounds or any other non-exclusive third-party sounds,</strong> you may not register the instrumental or your song in these systems, either directly or through your distributor (including “social media monetization” or “UGC” packs).</li>
+          <li><strong>If you hold a non-exclusive license,</strong> you may not do so under any circumstances.</li>
+          <li><strong>If the instrumental is custom-made and contains no third-party sounds,</strong> this limitation does not apply. Please contact us in writing first.</li>
         </ul>
         <p>
-          This doesn't stop you from registering your song in your name, distributing it or collecting your royalties. Many
-          distributors offer Content ID as an extra: leave it off if this limit applies to you. If a registration causes a
-          wrong claim, you must withdraw it as soon as you know or we tell you.
+          This does not prevent you from registering your song under your own name, distributing it to streaming platforms, or
+          collecting your royalties. If a distributor offers Content ID or audio protection as an optional add-on, disable it
+          whenever this limitation applies. If a registration triggers an erroneous claim, you must cancel it as soon as you
+          become aware of it or upon our notice.
         </p>
       </>
     ),
@@ -240,7 +246,7 @@ createRoot(document.getElementById("root")!).render(
     updated="December 27, 2026"
     intro={
       <>
-        <p><strong>The short version:</strong> a custom beat you've paid for is yours to release and monetize. Credit the producer, don't resell the beat or its sounds on their own, and keep your song out of Content ID if the beat uses royalty-free samples.</p>
+        <p><strong>The short version:</strong> a custom beat you've paid for is yours to release and monetize. Credit the producer, don't resell the beat or its sounds on their own, and keep your song out of automated claim systems, like YouTube Content ID, if the beat uses royalty-free samples.</p>
         <p>The full terms are below.</p>
       </>
     }
