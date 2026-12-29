@@ -72,7 +72,7 @@ export const StudioClosing = () => {
         <div className="mx-auto max-w-[1600px]">
           <div className="grid grid-cols-[1.45fr_0.95fr_1fr_1.3fr] gap-x-3 sm:gap-x-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
-              <p className="mb-2.5 text-[8px] uppercase leading-snug tracking-[0.08em] text-[#a1a1aa] sm:text-[10px] sm:tracking-[0.12em] lg:mb-5 lg:text-xs lg:tracking-[0.2em]">Custom beat studio by</p>
+              <p className="mb-2.5 text-[8px] uppercase leading-snug tracking-[0.08em] text-[#a1a1aa] sm:text-[8px] sm:tracking-[0.12em] lg:mb-5 lg:text-[9.6px] lg:tracking-[0.2em]">Custom beat studio by</p>
               <a href={`${MAIN_URL}/`} aria-label="QBI! Records — main website">
                 <img src={wordmarkWhite.url} alt="QBI! Records" className="w-20 sm:w-32 lg:w-48" />
               </a>
