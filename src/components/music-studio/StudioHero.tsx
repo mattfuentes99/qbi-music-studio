@@ -28,7 +28,7 @@ export const StudioHero = () => {
         <div className="flex items-center justify-center gap-4">
           <Equalizer />
           <p className="text-xs font-medium text-muted-foreground">
-            QBI! Music Studio — Custom Production
+            Custom beat studio by QBI! Records
           </p>
         </div>
         <h1 className="display mt-6 text-5xl text-foreground sm:text-7xl lg:text-8xl">
