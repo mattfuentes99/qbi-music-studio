@@ -8,8 +8,7 @@ const sections: LegalSection[] = [
     title: "Who we are",
     body: (
       <p>
-        QBI! Music Studio is run by QBI! Records (“QBI!”, “we”, “us”), which decides how and why your data is used on
-        this site. For anything about your data, write to <Mail />.
+        This custom beat studio is a project by QBI! Records (“QBI!”, “we”, “us”). We decide how and why your data is used on this site. For anything about your data, write to <Mail />.
       </p>
     ),
   },

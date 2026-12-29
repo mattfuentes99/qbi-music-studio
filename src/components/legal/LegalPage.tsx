@@ -23,7 +23,7 @@ export const LegalPage = ({ title, updated, intro, sections, current }: Props) =
   <div className="music-studio min-h-screen bg-background text-foreground">
     <header className="border-b border-white/10 px-5 py-5 sm:px-8">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4">
-        <a href="/" aria-label="QBI! Music Studio — home" className="shrink-0">
+        <a href="/" aria-label="Custom beat studio by QBI! Records — home" className="shrink-0">
           <img src={circle.url} alt="" className="h-10 w-10" />
         </a>
         <a href="/" className="text-[11px] uppercase tracking-[0.22em] text-white/70 hover:text-white">
@@ -33,7 +33,7 @@ export const LegalPage = ({ title, updated, intro, sections, current }: Props) =
     </header>
 
     <div className="mx-auto max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
-      <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-accent">QBI! Music Studio</p>
+      <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-accent">Custom beat studio by QBI! Records</p>
       <h1 className="display mt-5 text-5xl text-white sm:text-7xl">{title}</h1>
       <p className="mt-5 text-sm text-[#a1a1aa]">Last updated: {updated}</p>
       <div className="legal-text mt-8 max-w-3xl">{intro}</div>

@@ -50,7 +50,7 @@ export const StudioNav = () => {
   return (
     <header className="fixed inset-x-0 top-4 z-50 px-4 sm:top-6">
       <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-3 rounded-full border border-white/15 bg-black/70 px-4 backdrop-blur-md sm:px-5">
-        <a href="#top" onClick={scrollToTop} aria-label="QBI! Music Studio — back to top" className="hidden shrink-0 items-center md:flex">
+        <a href="#top" onClick={scrollToTop} aria-label="Custom beat studio by QBI! Records — back to top" className="hidden shrink-0 items-center md:flex">
           <img src={circle.url} alt="" className="h-8 w-8" />
         </a>
 

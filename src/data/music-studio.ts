@@ -146,7 +146,7 @@ export const team: TeamMember[] = [
     bio: "His sound is built around sampling, layered synthesizers, hard-hitting drums, and dark, cinematic textures. He moves between rap, trap, and atmospheric production, creating nocturnal soundscapes where every artist can find their own space.",
     specialties: ["Sampling", "Rap", "Trap", "Dark & Cinematic Production"],
     photo: sirFraktal.url,
-    alt: "Portrait of Sir Fraktal, producer at QBI! Music Studio",
+    alt: "Portrait of Sir Fraktal, producer at QBI! Records",
   },
   {
     name: "Julia Marro",
@@ -155,7 +155,7 @@ export const team: TeamMember[] = [
     bio: "Producer with a wide-ranging musical palette, from pop, electronic music, R&B, and Latin music to hip-hop, rock, disco, and tango. With a degree in Independent Recording & Production, and a minor in Psychology, from Berklee College of Music.",
     specialties: ["Pop", "R&B", "Electronic", "Latin", "Hip-Hop", "Genre-Blending"],
     photo: juliaMarro.url,
-    alt: "Portrait of Julia Marro, producer at QBI! Music Studio",
+    alt: "Portrait of Julia Marro, producer at QBI! Records",
     website: "https://juliamarro.com/",
   },
   {
@@ -165,7 +165,7 @@ export const team: TeamMember[] = [
     bio: "From a background in classical music to audio engineering, Tin Yan brings a musician's ear and a detail-oriented approach to mixing. Berklee MPTI, Class of 2025.",
     specialties: ["Mixing", "Musical Detail", "Sonic Balance"],
     photo: tinYanChan.url,
-    alt: "Portrait of Tin Yan Chan, mixing engineer at QBI! Music Studio",
+    alt: "Portrait of Tin Yan Chan, mixing engineer at QBI! Records",
   },
   {
     name: "Marcos Cantún",
@@ -174,7 +174,7 @@ export const team: TeamMember[] = [
     bio: "Recording and mixing engineer. Berklee MPTI, Class of 2025, bringing a focused, technical approach to the final sound of every track.",
     specialties: ["Recording", "Mixing", "Mastering"],
     photo: marcosCantun.url,
-    alt: "Portrait of Marcos Cantún, mixing and mastering engineer at QBI! Music Studio",
+    alt: "Portrait of Marcos Cantún, mixing and mastering engineer at QBI! Records",
   },
   {
     name: "Max Nunes",
@@ -183,7 +183,7 @@ export const team: TeamMember[] = [
     bio: "Singer, songwriter, and producer at The Ballroom Nashville. Max combines an artist's perspective with a production-driven approach to mixing and mastering, helping songs feel cohesive and finished.",
     specialties: ["Songwriting", "Production", "Mixing", "Mastering"],
     photo: maxNunes.url,
-    alt: "Portrait of Max Nunes, mixing and mastering engineer at QBI! Music Studio",
+    alt: "Portrait of Max Nunes, mixing and mastering engineer at QBI! Records",
     website: "https://www.sundaes.band/",
   },
 ];
